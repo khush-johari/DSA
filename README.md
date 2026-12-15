@@ -1,1 +1,1 @@
-# DSA
+In this Repo, I will practice DSA and update code on daily basis.
